@@ -1,0 +1,20 @@
+[
+  {
+    "id": "brisa",
+    "nome": "Brisa",
+    "preco_centavos": 8990,
+    "descricao": "Perfume cítrico leve, com notas de limão e chá verde. Frasco de 50 ml."
+  },
+  {
+    "id": "aurora",
+    "nome": "Aurora",
+    "preco_centavos": 9990,
+    "descricao": "Perfume floral de intensidade média, com notas de jasmim. Frasco de 50 ml."
+  },
+  {
+    "id": "madeira",
+    "nome": "Madeira",
+    "preco_centavos": 14990,
+    "descricao": "Perfume amadeirado intenso, com notas de cedro. Frasco de 100 ml."
+  }
+]
